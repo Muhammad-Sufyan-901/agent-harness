@@ -1,0 +1,7 @@
+# Local state, never published
+.skill-lock.json
+work/
+memory/history.jsonl
+node_modules/
+.DS_Store
+*.log

@@ -1,0 +1,10 @@
+JuliusBrussee/caveman| caveman caveman-commit caveman-review
+anthropics/skills| frontend-design skill-creator webapp-testing
+callstackincubator/agent-skills| react-native-best-practices
+cursor/plugins| unslop
+evanca/flutter-ai-rules| effective-dart flutter-best-practices riverpod
+laravel/boost| laravel-best-practices
+obra/superpowers| systematic-debugging test-driven-development verification-before-completion
+shadcn/ui| shadcn
+vercel-labs/agent-skills| vercel-composition-patterns vercel-react-best-practices vercel-react-native-skills web-design-guidelines
+vercel-labs/skills| find-skills

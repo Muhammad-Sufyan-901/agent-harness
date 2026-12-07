@@ -1,0 +1,9 @@
+Third-party skills
+
+This repository does not bundle third-party skills. `external-skills.txt`
+lists the upstream repositories. Install them from their authors:
+
+  npx skills add <owner>/<repo> -g
+
+Bundled skills (brainstorm, plan, build, verify, learn, malas) and all scripts
+are original work, MIT licensed.

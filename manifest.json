@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "canonical": "~/.agents",
+  "l0": "AGENTS.md",
+  "memory": "memory",
+  "work": "work",
+  "handoff": "handoff/CURRENT.md",
+  "limits": {
+    "l0": 150,
+    "l0Warn": 120,
+    "taste": 80,
+    "mistakes": 120,
+    "wins": 80,
+    "briefWords": 250,
+    "summaryLines": 8,
+    "listing": 18000
+  },
+  "adapters": {
+    "omp": {
+      "file": "~/.agents/AGENTS.md",
+      "mode": "native"
+    },
+    "claude": {
+      "file": "~/.claude/CLAUDE.md",
+      "mode": "import"
+    },
+    "codex": {
+      "file": "~/.codex/AGENTS.md",
+      "mode": "symlink"
+    },
+    "gemini": {
+      "file": "~/.gemini/GEMINI.md",
+      "mode": "symlink"
+    },
+    "commandcode": {
+      "file": "~/.commandcode/AGENTS.md",
+      "mode": "symlink"
+    }
+  },
+  "skillRoots": [
+    "~/.claude/skills",
+    "~/.commandcode/skills"
+  ],
+  "checks": [
+    "node ~/.agents/scripts/validate.mjs"
+  ],
+  "commands": "commands",
+  "doctor": "scripts/doctor.mjs",
+  "trimHook": "scripts/post-update.sh",
+  "trims": "scripts/apply-skill-trims.mjs"
+}
